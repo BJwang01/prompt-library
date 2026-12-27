@@ -1,0 +1,31 @@
+# 运行时数据（首次启动为空库，由用户导入或新建藏书后生成）
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# 本地工具与测试产物
+.workbuddy/
+tests/tmp-ui/
+tests/shots/
+tests/chrome-profile/
+
+# 环境与密钥
+.env
+.env.*
+*.pem
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
